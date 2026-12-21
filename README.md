@@ -1,5 +1,11 @@
 # DISPLAYSTICK — Linux Virtual Framebuffer (`/dev/fb1`) & Console Guide
 
+Combines a CH347 and SPI2HDMI to provide a framwbuffer console over USB
+
+<img width="1600" height="1311" alt="image" src="https://github.com/user-attachments/assets/eb199783-334d-4a30-9d1f-c1ea5a4e981a" />
+
+<img width="1200" height="998" alt="image" src="https://github.com/user-attachments/assets/b23c66b1-fd68-42a5-bcef-5f18258ce90a" />
+
 Complete setup guide for **DISPLAYSTICK** — creating a `640x480` 16-bit RGB565 Linux framebuffer (`/dev/fb1`) and streaming it over a **WCH CH347T** USB-to-SPI/GPIO adapter to an **SPI2HDMI** display on Ubuntu (`7.0.0-1022-oem` and other modern kernels where `vfb.ko` is disabled).
 
 ---
@@ -593,3 +599,15 @@ SDL_VIDEODRIVER=fbcon SDL_FBDEV=/dev/fb1 ./your_sdl_app
 - **`Key was rejected by service` on `insmod`**: Secure Boot is active; sign `vfb_simple.ko` with `sign-file` using your MOK key in `/var/lib/shim-signed/mok/`.
 - **`ioctl VT_WAITACTIVE: Interrupted system call` frozen on screen**: Avoid running `fbi -T 1` from an SSH or desktop session without switching VTs. Clear the buffer with `sudo dd if=/dev/zero of=/dev/fb1 bs=4096 count=150`.
 - **Kernel updates**: Whenever Ubuntu installs a new kernel version, rebuild, re-sign, and reinstall `vfb_simple.ko` into `/lib/modules/$(uname -r)/extra/` followed by `sudo depmod -a`.
+
+---
+
+## ⚠️ Disclaimer
+> **Warning:** Use of this repository is at your own risk. The project developer accept no liability for hardware damage, malfunctions, or safety hazards resulting from replication.
+
+---
+
+## ☕ Support My Work
+If this open hardware project brings utility to you, consider supporting my design pipeline!
+
+[![Buy Me A Coffee](https://img.shields.io/badge/buy_me_a_coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/mark.birss)
