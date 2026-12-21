@@ -6,6 +6,8 @@ Combines a CH347 and SPI2HDMI to provide a framwbuffer console over USB
 
 <img width="1200" height="998" alt="image" src="https://github.com/user-attachments/assets/b23c66b1-fd68-42a5-bcef-5f18258ce90a" />
 
+<img width="1080" height="500" alt="image" src="https://github.com/user-attachments/assets/99c4f546-541c-4ee3-a3fd-821cedfa2f8f" />
+
 Complete setup guide for **DISPLAYSTICK** — creating a `640x480` 16-bit RGB565 Linux framebuffer (`/dev/fb1`) and streaming it over a **WCH CH347T** USB-to-SPI/GPIO adapter to an **SPI2HDMI** display on Ubuntu (`7.0.0-1022-oem` and other modern kernels where `vfb.ko` is disabled).
 
 ---
