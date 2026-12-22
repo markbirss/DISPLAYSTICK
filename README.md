@@ -603,6 +603,12 @@ CH347T Board
 
 https://www.aliexpress.com/item/1005010430090364.html
 
+SPI2HDMI Module
+
+The current batch is sold out. Stock is expected to be restored around January 10 2027.
+
+https://shop.sipeed.com/store/SPI2HDMI
+
 ---
 
 ## Further Reading
