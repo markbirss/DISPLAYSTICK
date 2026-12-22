@@ -595,6 +595,22 @@ SDL_VIDEODRIVER=fbcon SDL_FBDEV=/dev/fb1 ./your_sdl_app
 
 ---
 
+## Requires
+
+https://github.com/i-can-penguin/ch34x_mphsi_master_linux/tree/autoprobe
+
+CH347T Board
+
+https://www.aliexpress.com/item/1005010430090364.html
+
+---
+
+## Further Reading
+
+https://wiki.sipeed.com/hardware/en/modules/spi2hdmi/spi2hdmi.html
+
+---
+
 ## Troubleshooting
 
 - **`modprobe: Module vfb not found`**: Modern Ubuntu `-oem` kernels disable `CONFIG_FB_VIRTUAL`. Use `vfb_simple.ko` in Step 2 instead.
