@@ -1,6 +1,6 @@
 # DISPLAYSTICK — Linux Virtual Framebuffer (`/dev/fb1`) & Console Guide
 
-Combines a CH347 and SPI2HDMI to provide a framwbuffer console over USB
+Combines a CH347T Board and SPI2HDMI Module to provide a framwbuffer console over USB
 
 <img width="1600" height="1311" alt="image" src="https://github.com/user-attachments/assets/eb199783-334d-4a30-9d1f-c1ea5a4e981a" />
 
