@@ -4,6 +4,8 @@ Combines a CH347T Board and SPI2HDMI Module to provide a framwbuffer console ove
 
 <img width="1600" height="1311" alt="image" src="https://github.com/user-attachments/assets/eb199783-334d-4a30-9d1f-c1ea5a4e981a" />
 
+<img width="840" height="917" alt="image" src="https://github.com/user-attachments/assets/2cde6955-bbbe-4f37-a6e2-781265ad52c4" />
+
 <img width="1200" height="998" alt="image" src="https://github.com/user-attachments/assets/b23c66b1-fd68-42a5-bcef-5f18258ce90a" />
 
 <img width="1080" height="500" alt="image" src="https://github.com/user-attachments/assets/99c4f546-541c-4ee3-a3fd-821cedfa2f8f" />
