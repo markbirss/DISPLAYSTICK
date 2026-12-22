@@ -10,7 +10,7 @@ Combines a CH347T Board and SPI2HDMI Module to provide a framwbuffer console ove
 
 <img width="1080" height="500" alt="image" src="https://github.com/user-attachments/assets/99c4f546-541c-4ee3-a3fd-821cedfa2f8f" />
 
-Complete setup guide for **DISPLAYSTICK** — creating a `640x480` 16-bit RGB565 Linux framebuffer (`/dev/fb1`) and streaming it over a **WCH CH347T** USB-to-SPI/GPIO adapter to an **SPI2HDMI** display on Ubuntu (`7.0.0-1022-oem` and other modern kernels where `vfb.ko` is disabled).
+Complete setup guide for **DISPLAYSTICK** — creating a `640x480` 16-bit RGB565 Linux framebuffer (`/dev/fb1`) and streaming it over a **WCH CH347T** in Mode1 USB-to-SPI/GPIO adapter to an **SPI2HDMI** display on Ubuntu (`7.0.0-1022-oem` and other modern kernels where `vfb.ko` is disabled).
 
 ---
 
@@ -601,7 +601,11 @@ SDL_VIDEODRIVER=fbcon SDL_FBDEV=/dev/fb1 ./your_sdl_app
 
 https://github.com/i-can-penguin/ch34x_mphsi_master_linux/tree/autoprobe
 
-CH347T Board
+CH347T Board Set to Mode 1
+
+S1 ON (UP)
+
+S2 OFF
 
 https://www.aliexpress.com/item/1005010430090364.html
 
