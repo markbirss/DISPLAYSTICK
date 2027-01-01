@@ -17,6 +17,9 @@ Complete setup guide for **DISPLAYSTICK** — creating a `640x480` 16-bit RGB565
 ---
 
 ```
+#sudo mount /dev/nvme1n1p2 /mnt
+sudo apt update && sudo apt install -y fbset
+
 tar -xzf displaystick-v1.0.0.tar.gz -C ~
 cd ~/displaystick
 ./install.sh
