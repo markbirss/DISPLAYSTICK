@@ -16,10 +16,12 @@ Complete setup guide for **DISPLAYSTICK** — creating a `640x480` 16-bit RGB565
 
 ---
 
+```
 tar -xzf displaystick-v1.0.0.tar.gz -C ~
 cd ~/displaystick
 ./install.sh
 ./run.sh
+```
 
 ---
 
